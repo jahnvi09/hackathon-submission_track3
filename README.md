@@ -1,4 +1,20 @@
-AI Code Quality Evaluator
+# Track 3: AI in Software Engineering
+
+Theme: Make code generation smarter, cleaner, and production-ready.
+
+Overview:
+LLMs can generate code for simple tasks, but complex, production-ready code often fails to meet software engineering standards. This track challenges teams to assess and improve generated code quality.
+
+Focus Areas:
+
+    Review existing AI tools and approaches to avoid reinventing the wheel
+    Build a software evaluator agent to assess generated code
+    Check for modularity, maintainability, and adherence to best practices
+    Score or benchmark LLM-generated code for production readiness
+
+Inspiration:
+Anyone can generate code. Engineers craft systems that last.
+
 
 Step 1: Create Virtual Environment
 python3 -m venv .venv
